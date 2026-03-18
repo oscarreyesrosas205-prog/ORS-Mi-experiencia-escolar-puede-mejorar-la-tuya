@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Menú con Submenús</title>
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar{
+    background:#222;
+}
+
+.menu{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+}
+
+.menu > li{
+    position:relative;
+}
+
+.menu > li > a{
+    display:block;
+    padding:15px 20px;
+    color:white;
+    text-decoration:none;
+}
+
+.menu > li > a:hover{
+    background:#444;
+}
+
+.submenu{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#333;
+    list-style:none;
+    padding:0;
+    margin:0;
+    min-width:180px;
+}
+
+.submenu li a{
+    display:block;
+    padding:12px 15px;
+    color:white;
+    text-decoration:none;
+}
+
+.submenu li a:hover{
+    background:#555;
+}
+
+.menu li:hover .submenu{
+    display:block;
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+<ul class="menu">
+    
+    <li>
+        <a href="#">Menú 1</a>
+        <ul class="submenu">
+            <li><a href="#">Submenú 1</a></li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="#">Menú 2</a>
+        <ul class="submenu">
+            <li><a href="#">Submenú 2</a></li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="#">Menú 3</a>
+        <ul class="submenu">
+            <li><a href="#">Submenú 3</a></li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="#">Menú 4</a>
+        <ul class="submenu">
+            <li><a href="#">Submenú 4</a></li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="#">Menú 5</a>
+        <ul class="submenu">
+            <li><a href="#">Submenú 5</a></li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="#">Menú 6</a>
+        <ul class="submenu">
+            <li><a href="#">Submenú 6</a></li>
+        </ul>
+    </li>
+
+</ul>
+</nav>
+
+</body>
+</html>
